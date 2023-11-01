@@ -1,0 +1,10 @@
+Bij het onderzoeken van een mogelijke tech-stack is het belangrijk de belanghebbenden - in het engels stakeholders - goed in acht te nemen. Bij het werken met de tech-stack komen immers meerdere partijen samen. Mijn organisatie die als ontwikkelaar van een systeem ingehuurd wordt, de gebruiker die uiteindelijk met het systeem moet gaan werken én (medewerkers van) de opdrachtgever die het systeem gaat beheren.
+
+Mijn keuze voor een tech-stack heeft enorme impact op alledrie deze partijen en een verkeerde keuze kan een onbruikbaar systeem opleveren, iets wat we natuurlijk ten allen tijden willen voorkomen. Daarom is het verstandig bij het onderzoeken van een mogelijke tech-stack verschillende invalshoeken te gebruiken.
+
+In mijn onderzoek heb ik van de drie eerdergenoemde invalshoeken uitgezocht wat de gebruikservaring zijn:
+
+User eXperience (UX)
+Developer eXperience (DX)
+Content management eXperience (CMX)
+Mijn gekozen Tech-stack is: Framework (Nuxt.js) & de CMS (Strapi).
