@@ -1,10 +1,11 @@
-Bij het onderzoeken van een mogelijke tech-stack is het belangrijk de belanghebbenden - in het engels stakeholders - goed in acht te nemen. Bij het werken met de tech-stack komen immers meerdere partijen samen. Mijn organisatie die als ontwikkelaar van een systeem ingehuurd wordt, de gebruiker die uiteindelijk met het systeem moet gaan werken én (medewerkers van) de opdrachtgever die het systeem gaat beheren.
+Bij het kiezen van een tech-stack is het belangrijk om rekening te houden met de verschillende belanghebbenden. Deze belanghebbenden zijn de ontwikkelaars, de gebruikers en de beheerders.
 
-Mijn keuze voor een tech-stack heeft enorme impact op alledrie deze partijen en een verkeerde keuze kan een onbruikbaar systeem opleveren, iets wat we natuurlijk ten allen tijden willen voorkomen. Daarom is het verstandig bij het onderzoeken van een mogelijke tech-stack verschillende invalshoeken te gebruiken.
+De keuze voor een tech-stack heeft een grote impact op deze belanghebbenden. Een verkeerde keuze kan leiden tot een onbruikbaar systeem. Daarom is het belangrijk om bij het kiezen van een tech-stack verschillende invalshoeken te gebruiken.
 
 In mijn onderzoek heb ik van de drie eerdergenoemde invalshoeken uitgezocht wat de gebruikservaring zijn:
 
-User eXperience (UX)
-Developer eXperience (DX)
-Content management eXperience (CMX)
-Mijn gekozen Tech-stack is: Framework (Nuxt.js) & de CMS (Strapi).
+Gebruikerservaring (UX): Hoe gebruiksvriendelijk is het systeem voor de gebruikers?
+Ontwikkelaarservaring (DX): Hoe makkelijk is het om het systeem te ontwikkelen?
+Content management ervaring (CMX): Hoe makkelijk is het om content te beheren in het systeem?
+
+Op basis van mijn onderzoek heb ik gekozen voor de tech-stack React en DATOCMS. Deze tech-stack biedt een goede balans tussen de verschillende invalshoeken.
