@@ -52,3 +52,10 @@ Eenvoudig te integreren is met React. DatoCMS biedt een React-library die het ge
 ### Samen
 
 Wanneer React en DatoCMS worden gebruikt samen, kunnen ze een krachtige combinatie zijn voor het creëren van een goede gebruikerservaring. React kan worden gebruikt om de gebruikersinterface te bouwen, terwijl DatoCMS kan worden gebruikt om de content te beheren. Het mooie aan dit Tech stack is dat je kan rekening houden met meerdere belanghebbende en ook nog dankzij dat een goeie UX kan realiseren.
+
+
+## Audit
+
+Gelukkig haal ik nu met alles 100% behalve met toegankelijkheid maar dat is verklaarbaar wegens dat ik nog niet klaar met bouwen van de pagina en het maar kleine problemen zijn die makkelijk op te lossen zijn. Zie Screenshot
+
+![image](https://github.com/fatihg61/choices-choices-justify-your-tech-stack/assets/112856020/ae01c190-5728-4903-8399-0eaf0a37bb95)
