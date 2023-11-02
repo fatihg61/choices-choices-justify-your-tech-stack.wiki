@@ -1,0 +1,1 @@
+React en DATOCMS is een fijne samenwerking voor mijn doeleinde vooral door de grote community der achter en heel veel documentatie kan vinden. Bijvoorbeeld met sveltekit was het fijn werken maar er is gewoon te weinig docs. Ik liep veelste vaak vast daarmee en met react kan ik veel sneller schakelen.
